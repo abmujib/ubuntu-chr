@@ -5,7 +5,7 @@ This is a script to automatically install Mikrotik Chr on Ubuntu versions 20.04,
 sudo su
 ```
 ```
-wget
+wget https://raw.githubusercontent.com/abmujib/ubuntu-chr/refs/heads/main/install.sh
 ```
 ```
 chmod +x install.sh
